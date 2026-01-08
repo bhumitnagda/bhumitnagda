@@ -1,16 +1,16 @@
-## Hi there 👋
+**Hey there** 👋
 
-<!--
-**bhumitnagda/bhumitnagda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Bhumit, a third-year B.Tech student in Information Technology at the University of Mumbai.
 
-Here are some ideas to get you started:
+I enjoy working on software that focuses on clarity, structure, and reliability.  
+My current work is centered around Python projects, including **MiniOS**, a mini operating system simulator.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I mostly work with Python, JavaScript, and SQL (MySQL, SQLite).  
+On the tooling side, I use libraries and frameworks like NumPy, pandas, Music21, Node.js, Express.js, and Lenis.
+
+I’m interested in data engineering and enjoy working on building and maintaining data pipelines in the background.
+
+### Fun Facts
+- I enjoy playing the piano, chess, and working out at the gym  
+- Jazz is my favorite music because it balances creativity and structure, much like good code
+
