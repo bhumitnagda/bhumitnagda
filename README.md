@@ -11,6 +11,6 @@ On the tooling side, I use libraries and frameworks like NumPy, pandas, Music21,
 I’m interested in data engineering and enjoy working on building and maintaining data pipelines in the background.
 
 ### Fun Facts
-- I enjoy playing the piano, chess, and working out at the gym  
-- Jazz is my favorite music because it balances creativity and structure, much like good code
+- I enjoy playing the piano, chess, and working out at the gym.
+- Jazz is my favorite music because it balances creativity and structure, much like good code.
 
